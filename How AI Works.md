@@ -18,7 +18,7 @@
     
 - **[[Positional Encoding | Positional Encoding / RoPE Application]]:** Positional information is injected either by adding sine/cosine positional vectors or applying **Rotary Position Embeddings (RoPE)** directly to the vector representations so the model tracks token order.
     
-- **Tensor Batching & Padding:** Input tensors are shaped into standard dimensions `(batch_size, sequence_length, hidden_dimension)` ready for parallel GPU matrix multiplication.
+- **[[Tensor Batching & Padding]]:** Input tensors are shaped into standard dimensions `(batch_size, sequence_length, hidden_dimension)` ready for parallel GPU matrix multiplication.
 ---
 ## Phase 3: The Transformer Decoder Block Loop (Repeated $N$ Times, e.g., 32 to 80 times)
 
