@@ -3,10 +3,10 @@
 
 ---
 ## Phase 1: Input Preprocessing & Tokenization
-- **[[Unicode Normalization (NFKC)]]** : Raw text characters are normalized into a standardized byte format so characters with different visual representations (e.g., accented letters) are handled uniformly.
-- **Byte Fallback Conversion:** Characters are broken down into raw UTF-8 bytes (numbers 0–255) to guarantee no unknown character errors occur.
+- **[[Unicode Normalization (NFKC)]]**: Raw text characters are normalized into a standardized byte format so characters with different visual representations (e.g., accented letters) are handled uniformly.
+- **[[Byte Fallback Conversion]]:** Characters are broken down into raw UTF-8 bytes (numbers 0–255) to guarantee no unknown character errors occur.
 
-- **Subword Tokenization (BPE / SentencePiece):** The tokenizer scans the byte stream and iteratively merges frequent byte/character pairs based on a pre-trained vocabulary merge list.
+- **[[Subword Tokenization | Subword Tokenization (BPE / SentencePiece)]]**: The tokenizer scans the byte stream and iteratively merges frequent byte/character pairs based on a pre-trained vocabulary merge list.
 
 - **Token ID Mapping:** Subword strings are translated into integer IDs by looking them up in the model's vocabulary dictionary.
 
