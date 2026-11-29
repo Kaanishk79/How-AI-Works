@@ -8,13 +8,13 @@
 
 - **[[Subword Tokenization | Subword Tokenization (BPE / SentencePiece)]]**: The tokenizer scans the byte stream and iteratively merges frequent byte/character pairs based on a pre-trained vocabulary merge list.
 
-- **Token ID Mapping:** Subword strings are translated into integer IDs by looking them up in the model's vocabulary dictionary.
+- **[[Token ID Mapping]]:** Subword strings are translated into integer IDs by looking them up in the model's vocabulary dictionary.
 
-- **Special Token Injection:** Structural formatting tokens (such as `<|im_start|>`, `<|im_end|>`, system prompts, or turn markers) are prepended, appended, or inserted to structure the conversation for the model.
+- **[[Special Token Injection]]:** Structural formatting tokens (such as `<|im_start|>`, `<|im_end|>`, system prompts, or turn markers) are prepended, appended, or inserted to structure the conversation for the model.
 ---
 ## Phase 2: Embedding & Positional Setup
 
-- **Token Embedding Lookup:** Each integer token ID is used to index into the static Embedding Matrix ($E$), retrieving a dense multi-dimensional vector ($d_{model}$) for each token.
+- **[[Token Embedding Lookup]]:** Each integer token ID is used to index into the static Embedding Matrix ($E$), retrieving a dense multi-dimensional vector ($d_{model}$) for each token.
     
 - **Positional Encoding / RoPE Application:** Positional information is injected either by adding sine/cosine positional vectors or applying **Rotary Position Embeddings (RoPE)** directly to the vector representations so the model tracks token order.
     
