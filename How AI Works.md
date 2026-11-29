@@ -16,7 +16,7 @@
 
 - **[[Token Embedding Lookup]]:** Each integer token ID is used to index into the static Embedding Matrix ($E$), retrieving a dense multi-dimensional vector ($d_{model}$) for each token.
     
-- **Positional Encoding / RoPE Application:** Positional information is injected either by adding sine/cosine positional vectors or applying **Rotary Position Embeddings (RoPE)** directly to the vector representations so the model tracks token order.
+- **[[Positional Encoding | Positional Encoding / RoPE Application]]:** Positional information is injected either by adding sine/cosine positional vectors or applying **Rotary Position Embeddings (RoPE)** directly to the vector representations so the model tracks token order.
     
 - **Tensor Batching & Padding:** Input tensors are shaped into standard dimensions `(batch_size, sequence_length, hidden_dimension)` ready for parallel GPU matrix multiplication.
 ---
