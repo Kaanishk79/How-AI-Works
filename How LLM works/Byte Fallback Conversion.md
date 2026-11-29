@@ -1,3 +1,4 @@
+
 **Byte Fallback Conversion** is Step 2 in the LLM pipeline. It takes the clean, normalized Unicode string from Step 1 and converts every single character into raw bytes (numbers ranging from 0 to 255).
 
 This step guarantees that **no character can ever cause a tokenizer crash or produce an "unknown/out-of-vocabulary" token**, no matter how unusual, rare, or foreign the text is.

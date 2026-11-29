@@ -1,3 +1,7 @@
+---
+
+---
+
 **Subword Tokenization (Byte-Pair Encoding - BPE)** is Step 3 in the LLM pipeline. It takes the raw UTF-8 byte stream (or characters) and groups them into efficient subword units.
 
 To understand why this is necessary, you first need to understand the **Vocabulary Dilemma** that early AI models faced.

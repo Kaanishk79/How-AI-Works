@@ -1,3 +1,7 @@
+---
+
+---
+
 **Token ID Mapping** is Step 4 in the LLM preprocessing pipeline. Once text has been split into subwords via BPE (Step 3), those subword strings must be translated into **integer IDs** so that mathematical operations can be performed on them.
 
 ### 1. The Core Logic: The Tokenizer Vocabulary Dictionary

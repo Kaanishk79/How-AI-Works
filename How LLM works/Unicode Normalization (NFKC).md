@@ -1,3 +1,7 @@
+---
+
+---
+
 **Unicode Normalization (NFKC)** is the very first step an LLM takes before text touches any tokenization algorithm.
 
 To understand why this step is critical, you first need to understand a flaw in human text entry: **multiple distinct byte sequences can produce the exact same visual character on a screen.**

@@ -1,3 +1,7 @@
+---
+
+---
+
 **Special Token Injection** is Step 5 in the preprocessing pipeline. Once text has been converted into a sequence of standard integer token IDs (Step 4), structural markers called **special tokens** are injected into the array before it enters the neural network.
 
 ### 1. The Core Problem: Why Special Tokens Exist
