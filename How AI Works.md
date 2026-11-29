@@ -24,10 +24,10 @@
 
 Inside each Transformer layer, data passes through two major sub-layers (Attention and MLP), bookended by normalization and residual connections:
 
-- **Pre-Attention Layer Normalization (RMSNorm / LayerNorm):** Vector values are normalized to stabilize training and inference gradients before entering attention.
+- **[[Pre-Attention Layer Normalization | Pre-Attention Layer Normalization (RMSNorm / LayerNorm)]]:** Vector values are normalized to stabilize training and inference gradients before entering attention.
     
-- **Linear Projections ($\mathbf{Q}, \mathbf{K}, \mathbf{V}$):** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
-    
+- **[[Linear Projections | Linear Projections ($\mathbf{Q}, \mathbf{K}, \mathbf{V}$)]]:** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
+
 - **Multi-Head Splitting:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
     
 - **Attention Score Dot-Product:** The Query and Key matrices are multiplied ($\mathbf{Q} \mathbf{K}^T$) to calculate how much relevance every token has to every other token.
