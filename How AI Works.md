@@ -26,19 +26,19 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
 
 - **[[Pre-Attention Layer Normalization | Pre-Attention Layer Normalization (RMSNorm / LayerNorm)]]:** Vector values are normalized to stabilize training and inference gradients before entering attention.
     
-- **[[Linear Projections | Linear Projections ($\mathbf{Q}, \mathbf{K}, \mathbf{V}$)]]:** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
+- **[[Linear Projections | Linear Projections (Q, K, V)]]:** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
 
-- **Multi-Head Splitting:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
+- **[[Multi-Head Splitting]]:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
     
-- **Attention Score Dot-Product:** The Query and Key matrices are multiplied ($\mathbf{Q} \mathbf{K}^T$) to calculate how much relevance every token has to every other token.
+- **[[Attention Score Dot-Product]]:** The Query and Key matrices are multiplied ($\mathbf{Q} \mathbf{K}^T$) to calculate how much relevance every token has to every other token.
     
--  **Scaling:** The dot-product scores are divided by the square root of the head dimension ($\sqrt{d_k}$) to prevent exploding gradients.
+-  **[[Scaling]]:** The dot-product scores are divided by the square root of the head dimension ($\sqrt{d_k}$) to prevent exploding gradients.
     
--  **Causal Masking:** Future tokens are masked out (set to negative infinity) so the model cannot "cheat" and look ahead at words it hasn't generated yet.
+-  **[[Causal Masking]]:** Future tokens are masked out (set to negative infinity) so the model cannot "cheat" and look ahead at words it hasn't generated yet.
     
--  **Softmax Normalization:** Raw attention scores are passed through a Softmax function, turning them into percentage weights that sum to 1.0.
+-  **[[Softmax Normalization]]:** Raw attention scores are passed through a Softmax function, turning them into percentage weights that sum to 1.0.
     
--  **Context Vector Calculation:** The attention weights are multiplied by the Value matrix ($\mathbf{V}$) to produce a context-rich vector.
+-  **[[Context Vector Calculation]]:** The attention weights are multiplied by the Value matrix ($\mathbf{V}$) to produce a context-rich vector.
     
 -  **Head Concatenation & Output Projection ($W_o$):** All attention head outputs are stitched back together and multiplied by an output weight matrix.
     

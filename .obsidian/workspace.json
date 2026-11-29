@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "How AI Works.md",
+                "file": "How LLM works/Context Vector Calculation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "How AI Works"
+              "title": "Context Vector Calculation"
             }
           }
         ]
@@ -201,15 +201,21 @@
   },
   "active": "7f4563b023c28814",
   "lastOpenFiles": [
-    "How LLM works/Linear Projections.md",
     "How AI Works.md",
+    "How LLM works/Context Vector Calculation.md",
+    "How LLM works/Unicode Normalization (NFKC).md",
+    "How LLM works/Softmax Normalization.md",
+    "How LLM works/Causal Masking.md",
+    "How LLM works/Scaling.md",
+    "How LLM works/Attention Score Dot-Product.md",
+    "How LLM works/Multi-Head Splitting.md",
+    "How LLM works/Linear Projections.md",
     "How LLM works/Pre-Attention Layer Normalization.md",
     "How LLM works/Tensor Batching & Padding.md",
     "How LLM works/Token Embedding Lookup.md",
     "How LLM works/Special Token Injection.md",
     "How LLM works/Subword Tokenization.md",
     "How LLM works/Byte Fallback Conversion.md",
-    "How LLM works/Unicode Normalization (NFKC).md",
     "How LLM works/Positional Encoding.md",
     "How LLM works/Token ID Mapping.md",
     "How LLM works/Overview.base",
