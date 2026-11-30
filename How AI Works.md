@@ -26,7 +26,7 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
 
 - **[[Pre-Attention Layer Normalization | Pre-Attention Layer Normalization (RMSNorm / LayerNorm)]]:** Vector values are normalized to stabilize training and inference gradients before entering attention.
     
-- **[[Linear Projections | Linear Projections (Q, K, V)]]:** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
+- **[[Linear Projections]] ($\mathbf{Q}$, $\mathbf{K}$, $\mathbf{V}$) :** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
 
 - **[[Multi-Head Splitting]]:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
     
@@ -44,11 +44,11 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
     
 -  **[[First Residual Connection Addition]]:** The original input tensor entering this block is _added_ back to the attention output (skip connection) to prevent signal degradation.
     
--  **Pre-MLP Layer Normalization:** Normalization is applied again before the feed-forward network.
+-  **[[Pre-MLP Layer Normalization]]:** Normalization is applied again before the feed-forward network.
     
--  **MLP Up-Projection:** Vectors pass through a linear layer expanding the hidden dimension.
+-  **[[MLP Up-Projection]]:** Vectors pass through a linear layer expanding the hidden dimension.
     
--  **Non-Linear Activation (SwiGLU / GeLU):** An activation function filters the data, turning off inactive neurons and letting important signals pass.
+-  **[[Non-Linear Activation]] (SwiGLU / GeLU):** An activation function filters the data, turning off inactive neurons and letting important signals pass.
     
 -  **MLP Down-Projection:** The expanded data is projected back down to the model's standard hidden dimension size.
     
