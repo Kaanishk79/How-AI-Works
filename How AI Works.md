@@ -50,9 +50,9 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
     
 -  **[[Non-Linear Activation]] (SwiGLU / GeLU):** An activation function filters the data, turning off inactive neurons and letting important signals pass.
     
--  **MLP Down-Projection:** The expanded data is projected back down to the model's standard hidden dimension size.
+-  **[[MLP Down-Projection]]:** The expanded data is projected back down to the model's standard hidden dimension size.
     
--  **Second Residual Connection Addition:** The input to the MLP sub-layer is added back to its output.
+-  **[[Second Residual Connection Addition]]:** The input to the MLP sub-layer is added back to its output.
 ---
 ## Phase 4: Output Generation & Sampling
 
