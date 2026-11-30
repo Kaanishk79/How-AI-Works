@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "55fbf2ae8048cd7a",
@@ -186,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,7 +199,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f4563b023c28814",
+  "active": "ef0ed11e24f94af8",
   "lastOpenFiles": [
     "How AI Works.md",
     "How LLM works/Linear Projections.md",
