@@ -40,9 +40,9 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
     
 -  **[[Context Vector Calculation]]:** The attention weights are multiplied by the Value matrix ($\mathbf{V}$) to produce a context-rich vector.
     
--  **Head Concatenation & Output Projection ($W_o$):** All attention head outputs are stitched back together and multiplied by an output weight matrix.
+-  **[[Head Concatenation & Output Projection]] ($W_o$):** All attention head outputs are stitched back together and multiplied by an output weight matrix.
     
--  **First Residual Connection Addition:** The original input tensor entering this block is _added_ back to the attention output (skip connection) to prevent signal degradation.
+-  **[[First Residual Connection Addition]]:** The original input tensor entering this block is _added_ back to the attention output (skip connection) to prevent signal degradation.
     
 -  **Pre-MLP Layer Normalization:** Normalization is applied again before the feed-forward network.
     
