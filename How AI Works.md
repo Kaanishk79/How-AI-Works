@@ -62,7 +62,7 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
     
 -  **[[Logit Generation]]:** Raw, unconstrained numerical scores (**logits**) are produced for every single token in the vocabulary (e.g., 32,000 to 128,000 scores).
     
--  **Logit Biasing / Penalty Application:** Repetition penalties, frequency penalties, or presence penalties are applied directly to the logits to discourage looping or boring text.
+-  **[[Logit Biasing / Penalty Application]]:** Repetition penalties, frequency penalties, or presence penalties are applied directly to the logits to discourage looping or boring text.
     
 -  **Temperature Scaling:** All logits are divided by a temperature value ($T$) to flatten or sharpen the distribution.
     
