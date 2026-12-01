@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "How LLM works/Unicode Normalization (NFKC).md",
+                "file": "How LLM works/Logit Generation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unicode Normalization (NFKC)"
+              "title": "Logit Generation"
             }
           }
         ]
@@ -199,9 +199,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ef0ed11e24f94af8",
+  "active": "7f4563b023c28814",
   "lastOpenFiles": [
     "How AI Works.md",
+    "How LLM works/Logit Generation.md",
+    "How LLM works/Language Model Head Projection.md",
+    "How LLM works/Final Layer Normalization.md",
+    "How LLM works/Second Residual Connection Addition.md",
+    "How LLM works/Scaling.md",
+    "How LLM works/Unicode Normalization (NFKC).md",
+    "How LLM works/Softmax Normalization.md",
+    "How LLM works/Pre-MLP Layer Normalization.md",
+    "How LLM works/Non-Linear Activation.md",
+    "How LLM works/Multi-Head Splitting.md",
+    "How LLM works/MLP Up-Projection.md",
+    "How LLM works/MLP Down-Projection.md",
+    "How LLM works/Head Concatenation & Output Projection.md",
+    "How LLM works/First Residual Connection Addition.md",
+    "How LLM works/Context Vector Calculation.md",
+    "How LLM works/Causal Masking.md",
+    "How LLM works/Attention Score Dot-Product.md",
     "How LLM works/Linear Projections.md",
     "How LLM works/Pre-Attention Layer Normalization.md",
     "How LLM works/Tensor Batching & Padding.md",
@@ -209,15 +226,10 @@
     "How LLM works/Special Token Injection.md",
     "How LLM works/Subword Tokenization.md",
     "How LLM works/Byte Fallback Conversion.md",
-    "How LLM works/Unicode Normalization (NFKC).md",
     "How LLM works/Positional Encoding.md",
-    "How LLM works/Token ID Mapping.md",
     "How LLM works/Overview.base",
-    "Untitled.md",
-    "Special Token Injection.md",
     "Untitled",
     "How LLM works",
-    "Untitled.base",
-    "Welcome.md"
+    "Untitled.base"
   ]
 }

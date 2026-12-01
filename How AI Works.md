@@ -26,41 +26,41 @@ Inside each Transformer layer, data passes through two major sub-layers (Attenti
 
 - **[[Pre-Attention Layer Normalization | Pre-Attention Layer Normalization (RMSNorm / LayerNorm)]]:** Vector values are normalized to stabilize training and inference gradients before entering attention.
     
-- **[[Linear Projections | Linear Projections ($\mathbf{Q}, \mathbf{K}, \mathbf{V}$)]]:** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
+- **[[Linear Projections]] ($\mathbf{Q}$, $\mathbf{K}$, $\mathbf{V}$) :** The hidden states are multiplied by weight matrices to create **Queries ($\mathbf{Q}$)**, **Keys ($\mathbf{K}$)**, and **Values ($\mathbf{V}$)**.
 
-- **Multi-Head Splitting:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
+- **[[Multi-Head Splitting]]:** The $\mathbf{Q}, \mathbf{K}, \mathbf{V}$ tensors are split across multiple "attention heads" so the model can look at different linguistic relationships simultaneously.
     
-- **Attention Score Dot-Product:** The Query and Key matrices are multiplied ($\mathbf{Q} \mathbf{K}^T$) to calculate how much relevance every token has to every other token.
+- **[[Attention Score Dot-Product]]:** The Query and Key matrices are multiplied ($\mathbf{Q} \mathbf{K}^T$) to calculate how much relevance every token has to every other token.
     
--  **Scaling:** The dot-product scores are divided by the square root of the head dimension ($\sqrt{d_k}$) to prevent exploding gradients.
+-  **[[Scaling]]:** The dot-product scores are divided by the square root of the head dimension ($\sqrt{d_k}$) to prevent exploding gradients.
     
--  **Causal Masking:** Future tokens are masked out (set to negative infinity) so the model cannot "cheat" and look ahead at words it hasn't generated yet.
+-  **[[Causal Masking]]:** Future tokens are masked out (set to negative infinity) so the model cannot "cheat" and look ahead at words it hasn't generated yet.
     
--  **Softmax Normalization:** Raw attention scores are passed through a Softmax function, turning them into percentage weights that sum to 1.0.
+-  **[[Softmax Normalization]]:** Raw attention scores are passed through a Softmax function, turning them into percentage weights that sum to 1.0.
     
--  **Context Vector Calculation:** The attention weights are multiplied by the Value matrix ($\mathbf{V}$) to produce a context-rich vector.
+-  **[[Context Vector Calculation]]:** The attention weights are multiplied by the Value matrix ($\mathbf{V}$) to produce a context-rich vector.
     
--  **Head Concatenation & Output Projection ($W_o$):** All attention head outputs are stitched back together and multiplied by an output weight matrix.
+-  **[[Head Concatenation & Output Projection]] ($W_o$):** All attention head outputs are stitched back together and multiplied by an output weight matrix.
     
--  **First Residual Connection Addition:** The original input tensor entering this block is _added_ back to the attention output (skip connection) to prevent signal degradation.
+-  **[[First Residual Connection Addition]]:** The original input tensor entering this block is _added_ back to the attention output (skip connection) to prevent signal degradation.
     
--  **Pre-MLP Layer Normalization:** Normalization is applied again before the feed-forward network.
+-  **[[Pre-MLP Layer Normalization]]:** Normalization is applied again before the feed-forward network.
     
--  **MLP Up-Projection:** Vectors pass through a linear layer expanding the hidden dimension.
+-  **[[MLP Up-Projection]]:** Vectors pass through a linear layer expanding the hidden dimension.
     
--  **Non-Linear Activation (SwiGLU / GeLU):** An activation function filters the data, turning off inactive neurons and letting important signals pass.
+-  **[[Non-Linear Activation]] (SwiGLU / GeLU):** An activation function filters the data, turning off inactive neurons and letting important signals pass.
     
--  **MLP Down-Projection:** The expanded data is projected back down to the model's standard hidden dimension size.
+-  **[[MLP Down-Projection]]:** The expanded data is projected back down to the model's standard hidden dimension size.
     
--  **Second Residual Connection Addition:** The input to the MLP sub-layer is added back to its output.
+-  **[[Second Residual Connection Addition]]:** The input to the MLP sub-layer is added back to its output.
 ---
 ## Phase 4: Output Generation & Sampling
 
--  **Final Layer Normalization:** The final hidden state vector of the very last token in the sequence is normalized.
+-  **[[Final Layer Normalization]]:** The final hidden state vector of the very last token in the sequence is normalized.
     
--  **Language Model Head Projection:** The vector is multiplied by the model's output weight matrix (often tied to the embedding matrix) to project it back onto the entire vocabulary space.
+-  **[[Language Model Head Projection]]:** The vector is multiplied by the model's output weight matrix (often tied to the embedding matrix) to project it back onto the entire vocabulary space.
     
--  **Logit Generation:** Raw, unconstrained numerical scores (**logits**) are produced for every single token in the vocabulary (e.g., 32,000 to 128,000 scores).
+-  **[[Logit Generation]]:** Raw, unconstrained numerical scores (**logits**) are produced for every single token in the vocabulary (e.g., 32,000 to 128,000 scores).
     
 -  **Logit Biasing / Penalty Application:** Repetition penalties, frequency penalties, or presence penalties are applied directly to the logits to discourage looping or boring text.
     
